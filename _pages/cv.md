@@ -9,4 +9,4 @@ redirect_from:
 
 {% include base_path %}
 
-To access my CV please click on this [link](#)
+[Download my current CV]({{ "/files/Bozcaga_CV_202609.pdf" | relative_url }}).
