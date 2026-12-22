@@ -5,8 +5,10 @@ permalink: /publications/
 #author_profile: true
 ---
 
+## Papers
+
 - How does the increased share of renewable energy impact electricity markets and climate?: A natural experiment using the COVID-19 negative demand shock. 
-(Job market paper) [[Link](https://www.dropbox.com/s/a4a4o1sgft1z7nw/Bozcaga_JMP_0222.pdf?dl=0)]
+[[Link](https://www.dropbox.com/s/a4a4o1sgft1z7nw/Bozcaga_JMP_0222.pdf?dl=0)]
 
 - Green taxes and yellow vests: The effect of the French carbon tax on capital market responses and firm performance. 
 [[Abstract](https://www.dropbox.com/s/mxv59382cy1pgcj/French_CT_Abstract.pdf?dl=0)]
@@ -19,3 +21,7 @@ permalink: /publications/
 
 - Equal citizens, equal support?: Electoral Returns of the Conditional Cash Transfer Program in Turkey. (MA Thesis) 
 [[Summary](https://www.dropbox.com/s/2msh7i1tzd5hb77/MA%20Thesis%20Summary.pdf?dl=0)]
+
+## Articles
+
+- [Carbon taxation: benefits for Kazakhstan's climate pledges and economic competitiveness](https://astanatimes.com/2025/01/carbon-taxation-benefits-for-kazakhstans-climate-pledges-and-economic-competitiveness/). The Astana Times, 27 January 2025. (with Susanne Aakerfeldt, Daniel Besley and Natasha Sharma)

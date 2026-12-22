@@ -10,7 +10,7 @@ locale                   : "en-GB"
 title                    : "Mustafa Özgür Bozçağa"
 title_separator          : "-"
 name                     : &name "Mustafa Özgür Bozçağa"
-description              : &description "Applied economist and Regovia founder working on energy and power-sector economics, climate regulation, carbon pricing and economic policy appraisal."
+description              : &description "Applied economist, Principal Economist at WSP and founder of Regovia, working on energy and power-sector economics, climate regulation, carbon pricing and economic policy appraisal."
 url                      : https://ozgurbozcaga.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ozgurbozcaga.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Mustafa Özgür Bozçağa"
   avatar           : "profil_foto1.jpg"
-  bio              : "Founder and Principal, Regovia Ltd"
+  bio              : "Principal Economist, WSP. Founder and Principal, Regovia Ltd"
   location         : "London, UK"
   employer         :
   pubmed           : 
@@ -121,7 +121,6 @@ author:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -174,19 +173,7 @@ kramdown:
 
 
 # Collections
-collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
-  publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
-    output: true
-    permalink: /:collection/:path/
+collections: {}
 
 
 # Defaults
